@@ -12,6 +12,7 @@
 
 | Версия | Изменения |
 | --- | --- |
+| [v05](https://github.com/victoria-bax/teyvat-elements/tree/v05) | 407 иконок приложений и системных компонентов, обои для рабочего стола и экрана блокировки. |
 | [v04](https://github.com/victoria-bax/teyvat-elements/tree/v04) | Обновлены иконки и превью. |
 | [v03](https://github.com/victoria-bax/teyvat-elements/tree/v03) | Расширен набор иконок. |
 | [v02](https://github.com/victoria-bax/teyvat-elements/tree/v02) | Появились палитры всех семи стихий. |

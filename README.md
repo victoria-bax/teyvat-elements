@@ -41,6 +41,12 @@ To download an earlier version, select a tag below, open `Teyvat_Elements.hnt`, 
 | [v02](https://github.com/victoria-bax/teyvat-elements-theme/tree/v02) | Introduced color palettes for all seven elements. |
 | [v01](https://github.com/victoria-bax/teyvat-elements-theme/tree/v01) | Geo Zhongli Test debuted with five Geo-inspired icons. |
 
+## Fan project and artwork
+
+Teyvat Elements Theme is an unofficial fan project. It is not affiliated with or endorsed by miHoYo, HoYoverse, or HONOR. **All artwork created for this theme is AI-generated.**
+
+All rights to *Genshin Impact*, its characters, names, symbols, and original artwork remain with miHoYo, HoYoverse (COGNOSPHERE), and their respective rights holders. Other trademarks and app logos belong to their respective owners. I claim no ownership of any of these works or marks.
+
 ---
 
 ## Русская версия
@@ -65,3 +71,9 @@ To download an earlier version, select a tag below, open `Teyvat_Elements.hnt`, 
 ### Сборка и распаковка
 
 Для сборки запусти `python3 build.py` из корня репозитория. Скрипт заменит `Teyvat_Elements.hnt`. Для распаковки в новую папку используй `python3 unpack.py -o extracted`. Иконки для сборки находятся в `theme/icons/`.
+
+### Фанатский проект и права на изображения
+
+Teyvat Elements Theme — неофициальная фанатская тема. Проект не связан с miHoYo, HoYoverse или HONOR и не получил их официального одобрения. **Все иллюстрации для темы сгенерированы с помощью ИИ.**
+
+Все права на *Genshin Impact*, персонажей, названия, символику и оригинальные иллюстрации игры принадлежат miHoYo, HoYoverse (COGNOSPHERE) и другим соответствующим правообладателям. Права на остальные товарные знаки и логотипы приложений принадлежат их владельцам. Я не претендую на права на эти произведения и товарные знаки.

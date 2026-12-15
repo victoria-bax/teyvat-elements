@@ -34,6 +34,7 @@ To download an earlier version, select a tag below, open `Teyvat_Elements.hnt`, 
 
 | Version | Changes |
 | --- | --- |
+| [v07](https://github.com/victoria-bax/teyvat-elements-theme/tree/v07) | Added amber Control Centre toggles and notification actions. Tested on MagicOS 11. |
 | [v06](https://github.com/victoria-bax/teyvat-elements-theme/tree/v06) | Matched each icon’s elemental palette to the app’s colors and added ginkgo leaves and motifs from all seven elements. |
 | [v05](https://github.com/victoria-bax/teyvat-elements-theme/tree/v05) | Expanded the collection to 407 app and system icons and added home screen and lock screen wallpapers. |
 | [v04](https://github.com/victoria-bax/teyvat-elements-theme/tree/v04) | Updated the icons and theme preview. |
@@ -61,6 +62,7 @@ All rights to *Genshin Impact*, its characters, names, symbols, and original art
 
 | Версия | Изменения |
 | --- | --- |
+| [v07](https://github.com/victoria-bax/teyvat-elements-theme/tree/v07) | Добавлены янтарные переключатели центра управления и значки действий в уведомлениях. Проверено на MagicOS 11. |
 | [v06](https://github.com/victoria-bax/teyvat-elements-theme/tree/v06) | Палитры подобраны по цветам приложений. Добавлены листья гинкго и мотивы семи стихий. |
 | [v05](https://github.com/victoria-bax/teyvat-elements-theme/tree/v05) | 407 иконок приложений и системных компонентов, обои для рабочего стола и экрана блокировки. |
 | [v04](https://github.com/victoria-bax/teyvat-elements-theme/tree/v04) | Обновлены иконки и превью. |
